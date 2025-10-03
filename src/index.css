@@ -1,0 +1,35 @@
+:root {
+  --bg-dark: #0a0a0a;
+  --electric-blue: #00E0FF;
+  --neon-green: #39FF14;
+  --danger-red: #ff0033;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: white;
+  font-family: var(--font-mono);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: var(--electric-blue);
+}
+
+a {
+  color: var(--electric-blue);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+  background-color: #111;
+  box-shadow: 0 0 10px var(--electric-blue);
+}
+

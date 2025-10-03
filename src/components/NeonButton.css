@@ -1,0 +1,49 @@
+
+.neon-button {
+  background: #111;
+  color: #00E0FF;
+  border: 2px solid #00E0FF;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: 'JetBrains Mono', monospace;
+  transition: box-shadow 0.3s ease;
+}
+
+.neon-button:hover {
+  box-shadow: 0 0 10px #00E0FF;
+}
+
+
+@media (max-width: 768px) {
+  .metrics, .top-coins, .alerts-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .holdings-table th, .holdings-table td {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+
+  .alert-form {
+    flex-direction: column;
+  }
+}
+
+
+.card {
+  box-shadow: 0 0 10px var(--electric-blue);
+  transition: box-shadow 0.3s ease;
+}
+
+.alert-triggered {
+  box-shadow: 0 0 20px var(--neon-green);
+  animation: glowPulse 1s infinite;
+}
+
+@keyframes glowPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}

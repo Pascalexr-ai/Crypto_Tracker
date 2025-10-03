@@ -1,0 +1,43 @@
+
+.metrics {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin: 2rem 0;
+}
+
+.card {
+  background: #111;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #00E0FF;
+  width: 200px;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.positive {
+  color: #39FF14;
+}
+
+.negative {
+  color: #ff0033;
+}
+
+
+@media (max-width: 768px) {
+  .metrics, .top-coins, .alerts-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .holdings-table th, .holdings-table td {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+
+  .alert-form {
+    flex-direction: column;
+  }
+}

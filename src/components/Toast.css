@@ -1,0 +1,10 @@
+
+.toast {
+  background: #222;
+  color: white;
+  border-left: 4px solid #ff0033;
+  padding: 1rem;
+  margin: 1rem;
+  box-shadow: 0 0 10px #ff0033;
+  font-family: 'JetBrains Mono', monospace;
+}

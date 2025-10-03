@@ -1,0 +1,44 @@
+
+.top-coins {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coin-card {
+  background: #111;
+  border-radius: 8px;
+  padding: 1rem;
+  width: 150px;
+  text-align: center;
+  box-shadow: 0 0 10px #00E0FF;
+  transition: background-color 0.3s ease;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.coin-card img {
+  width: 32px;
+  height: 32px;
+}
+
+.change {
+  color: var(--neon-green);
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .metrics, .top-coins, .alerts-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .holdings-table th, .holdings-table td {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+
+  .alert-form {
+    flex-direction: column;
+  }
+}
